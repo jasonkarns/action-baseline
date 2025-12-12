@@ -23,11 +23,11 @@
     "url": "https://github.com/zaproxy/action-baseline/issues"
   },
   "dependencies": {
-    "@actions/artifact": "^0.2.0",
+    "@actions/artifact": "^5.0.1",
     "@actions/core": "^1.1.1",
     "@actions/exec": "^1.0.0",
     "@actions/github": "^1.0.0",
-    "@zaproxy/actions-common-scans": "^0.1.0",
+    "@zaproxy/actions-common-scans": "^1.3.0",
     "adm-zip": "^0.4.14",
     "d3-dsv": "^1.2.0",
     "github-api": "^3.3.0",
@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@zeit/ncc": "^0.21.1",
-    "eslint": "^6.3.0",
+    "eslint": "^9.39.1",
     "jest": "^24.9.0"
   }
 }
